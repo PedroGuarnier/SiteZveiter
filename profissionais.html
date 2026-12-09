@@ -431,7 +431,6 @@
                         <div class="profile-role" id="pRole"></div>
                     </div>
                 </div>
-                <div class="profile-bio" id="pBio"></div>
                 <div class="profile-tags" id="pTags" style="display:none;"></div>
                 <a class="profile-cta" id="pLink" href="#">Ver perfil completo →</a>
             </div>
@@ -566,7 +565,6 @@
                             <div class="profile-role" id="apRole"></div>
                         </div>
                     </div>
-                    <div class="profile-bio" id="apBio"></div>
                     <div class="profile-tags" id="apTags" style="display:none;"></div>
                     <a class="profile-cta" id="apLink" href="#">Ver perfil completo →</a>
                 </div>
@@ -637,7 +635,7 @@
             natasha:     { name:'Natasha Fernanda M. Fiore Correia',     role:'Sócia',  link:'natasha.html',      office:'Rio de Janeiro', areas:'Direito Ambiental\nRegulação',                                 edu:'Universidade Cândido Mendes — Graduação em Direito\nUCM — Especialização em Direito Civil', photo:'imgs/natasha.png', bio:'Tornou-se sócia em 2012. Atua em demandas cíveis estratégicas, incluindo processos de Recuperação Judicial. Assessora clientes em litígios complexos com vasta experiência em tribunais do Rio de Janeiro.' },
             carolina:    { name:'Carolina de Jesus Müller',              role:'Sócia',  link:'carolina.html',     office:'Brasília', areas:'Saúde Suplementar\nDireito Regulatório',                             edu:'UniCEUB — Centro Universitário de Brasília', photo: 'imgs/carolbsb.png', bio:'Atua na área de saúde suplementar e direito regulatório, com experiência em operadoras de planos de saúde e entidades hospitalares.' },
             juliane:     { name:'Juliane Boim Previtali',                role:'Sócia',  link:'juliane.html',      office:'Rio de Janeiro', areas:'Direito Empresarial\nRecuperação Judicial',                    edu:'Faculdade Brasileira de Ciências Jurídicas\nIBMEC — LLM', photo: 'imgs/nophoto.png', bio:'Integra o time do escritório com atuação em direito empresarial e recuperacional.' },
-            gustavo:     { name:'Gustavo Oliveira Caldeira Esganzela',   role:'Sócio',  link:'gustavo.html',      office:'Rio de Janeiro', areas:'Direito Empresarial\nContencioso',                             edu:'UVA-RJ — Graduação em Direito\nFMU — Especialização em Direito de Negócios\nPUC-MG — Direito Penal Econômico', photo:'imgs/gustavocaldeira.jpeg', bio:'Atua em contencioso empresarial e assessoria a grupos nacionais e internacionais.' },
+            gustavo:     { name:'Gustavo Oliveira Caldeira Esganzela',   role:'Sócio',  link:'gustavo.html',      office:'Rio de Janeiro', areas:'Direito Empresarial\nContencioso',                             edu:'UVA-RJ — Graduação em Direito\nFMU — Especialização em Direito de Negócios\nPUC-MG — Direito Penal Econômico\nPUC-MG — Advocacia Imobiliária e Registral', photo:'imgs/gustavocaldeira.jpeg', bio:'Atua em contencioso empresarial e assessoria a grupos nacionais e internacionais.' },
             mariaantonia:{ name:'Maria Antonia Simões Xavier De Souza',  role:'Sócia',  link:'mariaantonia.html', office:'Rio de Janeiro', areas:'Direito Empresarial\nRecuperação Judicial',                    edu:'IBMEC-RJ — Graduação em Direito\nPUC/RS — Especialização em Direito Digital e LGPD', photo:'imgs/mantonia.png', bio:'Integra o time do escritório com atuação em direito empresarial e recuperacional.' },
             felipe:      { name:'Felipe Zveiter',                        role:'Sócio',  link:'felipe.html',       office:'Rio de Janeiro', areas:'Direito Desportivo\nArbitragem',                               edu:'Graduação em Direito', bio:'Especializado em direito desportivo e arbitragem, com atuação em federações, clubes e atletas no âmbito nacional e internacional.' },
             meferreira:  { name:'Maria Eduarda Ferreira',                 role:'Advogada Associada', link:'meferreira.html',  office:'Rio de Janeiro', areas:'Contencioso Cível\nContingência Jurídica',                      edu:'Universidade Cândido Mendes (2019)', photo:'imgs/meferreira.png', bio:'Atua na contingência jurídica, auxiliando na análise e gestão de riscos legais relacionados às demandas de contencioso cível e estratégico.' },
@@ -664,7 +662,6 @@
             const p = profiles[key];
             document.getElementById('pName').textContent = p.name;
             document.getElementById('pRole').textContent = p.role;
-            document.getElementById('pBio').textContent = p.bio;
             document.getElementById('pOffice').textContent = p.office;
             document.getElementById('pAreas').innerHTML = p.areas.replace(/\n/g, '<br>');
             document.getElementById('pEdu').innerHTML = p.edu.replace(/\n/g, '<br>');
@@ -702,7 +699,6 @@
             const p = profiles[key];
             document.getElementById('apName').textContent = p.name;
             document.getElementById('apRole').textContent = p.role;
-            document.getElementById('apBio').textContent = p.bio;
             document.getElementById('apOffice').textContent = p.office;
             document.getElementById('apAreas').innerHTML = p.areas.replace(/\n/g, '<br>');
             document.getElementById('apEdu').innerHTML = p.edu.replace(/\n/g, '<br>');
